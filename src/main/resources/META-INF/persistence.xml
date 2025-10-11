@@ -2,7 +2,11 @@
 <persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 	<persistence-unit name="ProyectoMavenJpa2025">
 		<class>com.jpa.modelo.TblEmpleado</class>
+<<<<<<< HEAD
 
+=======
+		
+>>>>>>> e14ed520f4ccea8a3f59b2dcc7eee1ebc1af8586
 		
 		<!-- propiedades o configuración de la conexión a BASE DE DATOS -->
 		<properties>
